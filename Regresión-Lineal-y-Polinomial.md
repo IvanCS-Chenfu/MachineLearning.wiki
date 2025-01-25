@@ -1,4 +1,4 @@
-# Regresión Lineal
+# Regresión Lineal y Polinomial
 
 ## Obtenemos los Datos
 
