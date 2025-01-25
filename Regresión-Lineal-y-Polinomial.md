@@ -1,5 +1,8 @@
 # Regresión Lineal y Polinomial
 
+## Introducción
+Se crea un polinomio el cual el error al cuadrado de dicho polinomio a los valores rearles sea mínimo (mínimos cuadrados)
+
 ## Obtenemos los Datos
 
 Se puede realizar usando un archivo.csv mediante la librería ``` Pandas ``` o mediante los datasets de ``` slearn ```
@@ -85,3 +88,24 @@ Para comprobar lo óptimo que es nuestro modelo utilizaremos el método de R^2 (
 lr.score(X_train,Y_train)
 ```
 
+## Regresión Polinomial
+Se realiza de la misma manera que la regresión lineal. Si utilizamos dos variables "X1" y "X2", y queremos un polinomio de grado 2, en vez de utilizar esas variables solamente, se utilizarán todas las convinaciones entre ellas: "X1", "X2", "X1*X2", "X1^2", "x2^2". Para ello utilizaremos los siguientes comandos:
+
+```python
+from sklearn.preprocessing import PolynomialFeatures
+
+# Ajustamos el grado de nuestra regresión polinomial
+poli_reg = PolynomialFeatures(degree = 2) # Un grado demasiado grande puede ocasionar un sobreajuste
+
+# Transformamos las variables de entrenamiento a un mayor grado. (X pasan a X, X^2 ; X1 y X2 pasarían a X1, X2, X1^2, X2^2, X1X2)
+X_train_poli = poli_reg.fit_transform(X_train)
+X_test_poli = poli_reg.fit_transform(X_test)
+```
+
+Se realizará el entrenamiento de la misma manera:
+```python
+pr = linear_model.LinearRegression()
+
+pr.fit(X_train_poli,Y_train)
+```
+![image](https://github.com/user-attachments/assets/212286d9-d95e-47c3-99a5-921afa092aa6)
