@@ -1,6 +1,6 @@
 - [MachineLearning](https://github.com/IvanCS-Chenfu/MachineLearning/wiki)
    - [Regresión]()
-       - [Regresión Lineal]()
+       - [Regresión Lineal](https://github.com/IvanCS-Chenfu/MachineLearning/wiki/Regresi%C3%B3n-Lineal)
        - [Regresión Polinomial]()
        - []()
    - [Clasificación]()
