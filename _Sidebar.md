@@ -1,4 +1,4 @@
-- [MachineLearning](https://github.com/IvanCS-Chenfu/ESP32/wiki)
+- [MachineLearning](https://github.com/IvanCS-Chenfu/MachineLearning/wiki)
    - [ESP-NOW](https://github.com/IvanCS-Chenfu/ESP32/wiki/ESP%E2%80%90NOW)
    - [API-REST](https://github.com/IvanCS-Chenfu/ESP32/wiki/API%E2%80%90REST)
    - [WiFi](https://github.com/IvanCS-Chenfu/ESP32/wiki/WIFI)
