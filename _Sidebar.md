@@ -1,7 +1,7 @@
 - [MachineLearning](https://github.com/IvanCS-Chenfu/MachineLearning/wiki)
    - [Regresión]()
        - [Regresión Lineal y Polinomial](https://github.com/IvanCS-Chenfu/MachineLearning/wiki/Regresi%C3%B3n-Lineal)
-       - [Máquina de Soporte de Vectrores]()
+       - [Máquina de Soporte de Vectores](https://github.com/IvanCS-Chenfu/MachineLearning/wiki/M%C3%A1quina-de-Soporte-de-Vectores)
        - []()
    - [Clasificación]()
 - [Home](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki)
