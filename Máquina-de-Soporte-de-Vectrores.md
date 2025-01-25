@@ -1,1 +1,0 @@
-# Máquina de Soporte de Vectrores
